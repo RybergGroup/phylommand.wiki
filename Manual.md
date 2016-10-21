@@ -27,4 +27,4 @@ RUDISVG=YES will compile a rudimentary SVG viewer (rudisvg) as well. This option
 
     export DISPLAY=localhost:0.0
 
-There is no need to do on OS X or ordinary linux distributions (like Ubuntu).
+There is no need to do this on OS X or ordinary linux distributions (like Ubuntu).
