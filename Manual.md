@@ -5,7 +5,9 @@ Phylommand is a software package including four plus one programs. The four core
 
 ## Installation
 Phylommand is written in C++ and can be compiled using make and the gnu compilers. The basic version with the four core programs can be compiled executing make on the command line in the folder with the phylommand code (the downloaded files):
+
     make
+
 Phylommand has been successfully compiled on linux (Ubuntu) and MacOS X, and also on Windows using MinGW, but then with the WIN=YES option:
 
     make WIN=YES
