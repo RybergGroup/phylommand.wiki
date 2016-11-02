@@ -38,7 +38,7 @@ Output proportion sites that are different.
 ### --similarity / -s
 Output similarity between sequences (1-proportion different).
 ### --threads / -T
-This option is only valid if you have compiled pairalign with PTHREADS=YES (see [instalation](installation). Set the number of threads additional to the controlling thread, e.g.:
+This option is only valid if you have compiled pairalign with PTHREADS=YES (see [instalation](Phylommand-installation). Set the number of threads additional to the controlling thread, e.g.:
 
     pairalign -T 4
 
