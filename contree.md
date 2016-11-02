@@ -1,0 +1,65 @@
+# Contree
+Contree is a command line program for comparing trees. It can compare trees in one file/input against each other or compare the trees in one file/input to the trees in another file/input.
+
+This manual is based on the contree help function (-h) with successive changes.
+
+## Usage
+    contree [arguments] file.trees
+
+## Arguments
+### --add_to_support / -a
+Add one to the value of the internal node for each tree that that split is present in.
+### --calculate_support / -s
+Same as --add_to_support but divide the number by number of trees compared against.
+### --compare / -c
+Output conflicting splits where at least one branch support the conflict with more than given support, e.g.:
+
+    contree -c 0.7
+
+### --database / -d
+Give a second file of trees to compare against instead of comparing within the ordinary input. If - is given input will be taken from standard in instead of file, e.g.:
+
+    contree -d -
+
+In that case the input compared to must be given in a file (by -f or as last argument).
+### --decisiveness / -D
+Calculates proportion of random trees for which given gene sampling is decisive and the mean proportion of branches that are distinguished ([Sanderson et al. 2010, BMC Evol. Biol. 19:155](https://bmcevolbiol.biomedcentral.com/articles/10.1186/1471-2148-10-155)). The genes for each taxon are given as a comma (,) separated string, the genes for different taxon are separated by a bar (|). E.g:
+
+    contree -D 'ITS,RPB2|ITS|ITS,RPB2|RPB2|RPB2|ITS'
+
+Or alternatively in a file (given by -f or as last argument) with a comma separated string with the genes for each taxa on a separate row (see example_files/decisiveness.data.txt for an example). No taxon names, trees, or sequences are needed.
+### --iterations / -i
+Give numbers of iterations to do when calculating decisiveness, e.g.:
+
+    contree -D -i 1000 -f decisiveness.file
+
+### --file / -f
+Give file name for trees, or decisiveness, e.g.:
+
+    contree -f file.tree
+
+### --format
+Give format of input, e.g. --format nexus. If no format is given and the input is a file contree will try to guess the format, if it is through standard in it will assume newick format. A separate file format can be given for the database file after a ',', e.g.:
+
+    contree --format newick,nexus
+
+If only one format is given, it will be used for both tree files/inputs.
+
+### --help / -h
+Print this help.
+### --html
+Give output as tree in html (svg) format with conflicting tips coloured green and red when doing --compare.
+### --non_shared_tips / -t
+Print tip names not present in the other tree.
+### --output
+Ggive tree format for output, nexus (nex or x for short) or newick (new or w for short), e.g:
+
+    contree --output x
+
+Default w.
+### --robinson_foulds / -r
+Compute Robinson-Foulds metric between trees.
+### --rooted / -R
+Treat trees as rooted for --add_to_support and --calculate_support.
+### --verbose / -v
+Get additional output.
