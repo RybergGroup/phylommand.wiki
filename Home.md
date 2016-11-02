@@ -5,5 +5,8 @@ Phylommand is a software package including four plus one programs. The four core
 
 ## Manuals
 [Installation](Phylommand installation)
+
 [Treebender](treebender)
+
+[Pairalign](pairalign)
 
