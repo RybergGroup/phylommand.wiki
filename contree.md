@@ -19,7 +19,7 @@ Output conflicting splits where at least one branch support the conflict with mo
 ### --database / -d
 Give a second file of trees to compare against instead of comparing within the ordinary input. If - is given input will be taken from standard in instead of file, e.g.:
 
-    contree -d -
+    contree -d - -f tree_file.tree
 
 In that case the input compared to must be given in a file (by -f or as last argument).
 ### --decisiveness / -D
