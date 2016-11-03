@@ -31,7 +31,7 @@ Or alternatively in a file (given by -f or as last argument) with a comma separa
 ### --iterations / -i
 Give numbers of iterations to do when calculating decisiveness, e.g.:
 
-    contree -D -i 1000 -f decisiveness.file
+    contree -D -i 1000 -f decisiveness.data.txt
 
 ### --file / -f
 Give file name for trees, or decisiveness, e.g.:
