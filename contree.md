@@ -36,7 +36,7 @@ Give numbers of iterations to do when calculating decisiveness, e.g.:
 ### --file / -f
 Give file name for trees, or decisiveness, e.g.:
 
-    contree -f file.tree
+    contree -f tree_file.trees
 
 ### --format
 Give format of input, e.g. --format nexus. If no format is given and the input is a file contree will try to guess the format, if it is through standard in it will assume newick format. A separate file format can be given for the database file after a ',', e.g.:
