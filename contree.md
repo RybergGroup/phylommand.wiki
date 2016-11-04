@@ -48,7 +48,7 @@ If only one format is given, it will be used for both tree files/inputs.
 ### --help / -h
 Print this help.
 ### --html
-Give output as tree in html (svg) format with conflicting tips coloured green and red when doing --compare.
+Give output as tree in [html (svg)](conflict_trees.html) format with conflicting tips coloured green and red when doing --compare.
 ### --non_shared_tips / -t
 Print tip names not present in the other tree.
 ### --output
