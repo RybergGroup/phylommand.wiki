@@ -1,4 +1,7 @@
 # Treeator
+
+This manual is based on the help function (-h) of treeator with successive changes. 
+
 Treeator is a command line program to construct trees. The program take either a left triangular similarity matrix (neighbour joining) or a data matrix of fasta, nexus, or relaxed phylip format (not interleaved; parsimony/maximum
 likelihood) as input through standard in/ last argument/ as given below. For character data an alphabet is also needed, default is DNA (A T C G -).
 
