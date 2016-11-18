@@ -17,7 +17,7 @@ Complementary documentation is available through the links under the manual head
 
 ## Rudisvg
 Rudisvg is a rudimentary svg viewer that can be used to view trees output as svg by treebender (except for colors and different fonts). It is not meant to be a complete svg viewer but only a way to get a quick look at a tree.
-![Tree displayed by rudisvg](rudisvg_tree.png)
+![Tree displayed by rudisvg](https://github.com/mr-y/phylommand/rudisvg_tree.png)
 
 ## Manuals
 [Installation](Phylommand installation)
