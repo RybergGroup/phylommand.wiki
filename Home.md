@@ -5,7 +5,19 @@ Phylommand is a software package including four plus one programs. The four core
 
     treebender -h
 
-Complementary documentation is available through the links below.
+Complementary documentation is available through the links under the manual heading below.
+
+## [Treebender](treebender)
+
+## [Treeator](treeator)
+
+## [Contree](contree)
+
+## [Pairalign](pairalign)
+
+## Rudisvg
+Rudisvg is a rudimentary svg viewer that can be used to view trees output as svg by treebender (except for colors and different fonts). It is not meant to be a complete svg viewer but only a way to get a quick look at a tree.
+
 
 ## Manuals
 [Installation](Phylommand installation)
