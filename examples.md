@@ -1,5 +1,6 @@
 #Examples
-Here are some examples on how phylommand can be used. The examples assumes a
+
+These examples are based on the EXAMPLE file distributed with phylommand. The examples assumes a
 basic knowledge in how to work on the command line, for example that > will pipe
 the output from stdout (the screen) to a file which is the standard way of
 getting the output to a file in phylommand, e.g.:
@@ -14,7 +15,7 @@ To make and view a neighbour joining tree based on a mafft alignment:
     --output svg | rudisvg
 
 To create monophyletic OTUs based on the branch lengths in a tree (c.f. virtual
-taxa sensu Öpick et al 20XX):
+taxa sensu [Öpick et al 2009](http://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2009.02920.x/abstract)):
 
     treebender --cluster branch_length:0.03 tree_file.tree 
 
@@ -22,8 +23,7 @@ Get the parsimony score of all nearest neighbour interchange trees from:
 
     treebender --nni all tree_file.tree | treeator -f alignment_file.fst -p
 
-Get alignable groups based on MAD score (Smith et al. 2009, BMC Evol. Biol.
-9:37):
+Get alignable groups based on MAD score ([Smith et al. 2009](http://bmcevolbiol.biomedcentral.com/articles/10.1186/1471-2148-9-37)):
 
     pairalign --group alignment_groups alignment_file_with_taxon_string.fst
 
@@ -101,3 +101,22 @@ if you want to look at the rates over all trees in the tree distribution
 produced by BEAST. This does however quickly become incomprehensible, so you
 will probably need a script to do something meaningful with the output. Tracer
 is probably also an better alternative, in most cases.
+
+To reconstruct the ancestral state of the first trait in a DNA data matrix you
+can do:
+
+    treeator -a dna -t tree_file.tree --get_state_at_nodes \
+    -l alignment_file.fst
+
+If you want to make it a one rate model you can do:
+
+    treeator -a dna -t tree_file.tree --get_state_at_nodes -l \
+    -m 0,0,0,0,0,0,0,0,0,0,0,0 alignment_file.fst
+
+or as an symmetric model:
+
+    treeator -a dna -t tree_file.tree --get_state_at_nodes -l \
+    -m 0,1,2,0,3,4,1,3,5,2,4,5 alignment_file.fst
+
+Notice that these are not time reversible models. You may change the alphabet
+given to -a if you are working with other type of characters.
