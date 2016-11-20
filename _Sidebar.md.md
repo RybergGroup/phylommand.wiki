@@ -5,3 +5,4 @@
 * [Treeator cli reference](treeator)
 * [Contree cli reference](contree)
 * [Pairalign cli reference](pairalign)
+* [Miscellaneous](miscellaneous)
