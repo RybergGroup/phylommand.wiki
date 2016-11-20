@@ -1,3 +1,6 @@
 * [Home](Home)
 * [Installation](Phylommand-installation.md)
 * [Treebender cli reference](treebender.md)
+* [Treeator cli reference](#treeator.md)
+* [Contree cli reference](#contree.md)
+* [Pairalign cli reference](#pairalign.md)
