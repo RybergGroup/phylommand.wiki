@@ -1,3 +1,3 @@
 * [Home](Home)
-
-* [Troubleshooting](Troubleshooting)
+* [Installation](Phylommand-installation.md)
+* [Treebender command line reference](treebender.md)
