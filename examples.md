@@ -9,7 +9,7 @@ getting the output to a file in phylommand, e.g.:
  
 Many cases also assume that you are working in a bash shell or similar.
 
-To make and view a neighbour joining tree based on a mafft alignment:
+To make and view a neighbour joining tree based on a [mafft](https://mafft.cbrc.jp/alignment/software/) alignment and view it with [rudisvg](https://github.com/RybergGroup/rudisvg):
 
     mafft alignment_file.fst | pairalign -A -j -n -m | treeator -n | treebender \
     --output svg | rudisvg
